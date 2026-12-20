@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi sekolah</title>
+  <desc id="desc">Gedung sekolah berwarna krem di tengah halaman hijau dengan pepohonan dan bukit.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#dcebe1"/>
+      <stop offset="1" stop-color="#f2f0d9"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" x2="1">
+      <stop offset="0" stop-color="#8eae81"/>
+      <stop offset="1" stop-color="#6f9872"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" fill="url(#sky)"/>
+  <circle cx="570" cy="94" r="36" fill="#f3ce83" opacity=".9"/>
+  <path d="M0 281c83-63 156-37 233 4 91 48 164 39 252-12 91-53 164-37 235 5v202H0Z" fill="#a9c49b"/>
+  <path d="M0 337c104-49 178-32 276 10 92 40 170 34 250-4 82-39 133-34 194-6v143H0Z" fill="url(#hill)"/>
+  <path d="M0 398c138-33 233-24 353 10 108 31 228 13 367-21v93H0Z" fill="#527e5e"/>
+  <ellipse cx="371" cy="393" rx="211" ry="25" fill="#40694f" opacity=".23"/>
+  <g>
+    <path d="M214 197h293v183H214z" fill="#f3e8cd"/>
+    <path d="M194 198 359 116l167 82Z" fill="#527c63"/>
+    <path d="M210 197h300v17H210z" fill="#d7a64b"/>
+    <path d="M251 239h51v59h-51zM333 239h51v59h-51zM416 239h51v59h-51z" fill="#8bb4ac"/>
+    <path d="M247 235h59v8h-59zM329 235h59v8h-59zM412 235h59v8h-59z" fill="#fff5df"/>
+    <path d="M247 294h59v7h-59zM329 294h59v7h-59zM412 294h59v7h-59z" fill="#fff5df"/>
+    <path d="M331 316h57v64h-57z" fill="#b87953"/>
+    <path d="M349 338h21v42h-21z" fill="#edd6ad"/>
+    <path d="M337 183v-34h43v34" fill="#f4ecd8"/>
+    <path d="M331 149h55l-27-23Z" fill="#d7a64b"/>
+    <path d="M348 160h19v23h-19z" fill="#8bb4ac"/>
+    <path d="M341 183h34" stroke="#fff5df" stroke-width="5"/>
+  </g>
+  <g fill="#416d51">
+    <path d="M118 360h9v49h-9z"/>
+    <circle cx="122" cy="338" r="32"/>
+    <circle cx="98" cy="350" r="22"/>
+    <circle cx="143" cy="352" r="23"/>
+    <path d="M579 358h10v51h-10z"/>
+    <circle cx="584" cy="335" r="33"/>
+    <circle cx="559" cy="351" r="22"/>
+    <circle cx="606" cy="350" r="23"/>
+  </g>
+  <g fill="#d8e6ca" opacity=".9">
+    <circle cx="76" cy="408" r="4"/>
+    <circle cx="162" cy="426" r="3"/>
+    <circle cx="534" cy="418" r="4"/>
+    <circle cx="640" cy="400" r="3"/>
+    <circle cx="282" cy="425" r="3"/>
+    <circle cx="448" cy="434" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f1">
+    <meta name="description" content="Informasi program dan formulir pendaftaran siswa baru SMA 1 Ingin Jaya.">
+    <title>Sekolahku | Pendaftaran Siswa Baru</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#beranda" aria-label="Sekolahku, ke beranda">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>Sekolahku</span>
+      </a>
+      <a class="topbar-link" href="#pendaftaran">Daftar sekarang <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="beranda">
+      <section class="dashboard page-shell" aria-labelledby="school-name">
+        <div class="dashboard-main">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> PENERIMAAN SISWA BARU</p>
+          <h1 id="school-name">SMA 1 Ingin Jaya</h1>
+          <p class="intro">Temukan minatmu, tumbuhkan potensimu, dan siapkan langkah berikutnya bersama kami.</p>
+          <a class="button button-primary" href="#pendaftaran">Isi formulir pendaftaran <span aria-hidden="true">↓</span></a>
+
+          <section class="program-section" aria-labelledby="program-heading">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">JALUR PENGEMBANGAN</p>
+                <h2 id="program-heading">Program pilihan</h2>
+              </div>
+              <span class="section-count">03 PROGRAM</span>
+            </div>
+            <div id="program-list" class="program-grid"></div>
+          </section>
+        </div>
+
+        <aside class="school-card" aria-label="Profil sekolah">
+          <div class="school-image-wrap">
+            <img class="school-image" src="./school-profile.svg" alt="Ilustrasi gedung sekolah dengan pepohonan dan halaman hijau">
+            <span class="image-label">PROFIL SEKOLAH</span>
+          </div>
+          <div class="school-card-content">
+            <p class="eyebrow">SELAMAT DATANG DI</p>
+            <h2 id="school-name-card">SMA 1 Ingin Jaya</h2>
+            <p>Ruang belajar untuk bertanya, berkarya, dan peduli pada masa depan.</p>
+            <a class="text-link" href="#pendaftaran">Kenali program kami <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="school-card-footer">
+            <span><span class="status-dot" aria-hidden="true"></span> PENDAFTARAN DIBUKA</span>
+            <span>01 / 03</span>
+          </div>
+        </aside>
+      </section>
+
+      <section id="pendaftaran" class="registration page-shell" aria-labelledby="registration-heading">
+        <div class="registration-copy">
+          <p class="eyebrow">LANGKAH PERTAMA</p>
+          <h2 id="registration-heading">Mulai perjalananmu.</h2>
+          <p>Isi informasi dasar dan pilih program yang paling sesuai dengan minatmu.</p>
+          <div class="registration-note">
+            <span class="note-icon" aria-hidden="true">i</span>
+            <p>Formulir ini adalah demo statis. Informasi yang diisi tidak dikirim atau disimpan.</p>
+          </div>
+        </div>
+
+        <form id="registration-form" class="registration-form">
+          <div class="form-heading">
+            <span class="form-step">01</span>
+            <div>
+              <h3>Formulir calon siswa</h3>
+              <p>Kolom bertanda <span aria-hidden="true">*</span> wajib diisi.</p>
+            </div>
+          </div>
+
+          <label for="student-name">Nama lengkap <span aria-hidden="true">*</span></label>
+          <input id="student-name" name="studentName" type="text" autocomplete="name" placeholder="Contoh: Nanda Putri" required maxlength="80">
+
+          <label for="school-origin">Asal sekolah <span aria-hidden="true">*</span></label>
+          <input id="school-origin" name="schoolOrigin" type="text" autocomplete="organization" placeholder="Nama SMP / MTs" required maxlength="100">
+
+          <label for="student-contact">Nomor WhatsApp siswa / wali <span aria-hidden="true">*</span></label>
+          <input id="student-contact" name="contact" type="tel" autocomplete="tel" inputmode="tel" placeholder="Contoh: 08xxxxxxxxxx" pattern="[0-9+() -]{8,20}" title="Masukkan 8–20 karakter berupa angka atau tanda +, spasi, kurung, dan tanda hubung." required minlength="8" maxlength="20">
+
+          <label for="program-choice">Program yang diminati <span aria-hidden="true">*</span></label>
+          <select id="program-choice" name="program" required>
+            <option value="" selected disabled>Pilih salah satu program</option>
+          </select>
+
+          <button class="button button-primary submit-button" type="submit">Kirim minat pendaftaran <span aria-hidden="true">→</span></button>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer page-shell">
+      <span class="brand brand-footer"><span class="brand-mark" aria-hidden="true">S</span> Sekolahku</span>
+      <span id="footer-school-name">SMA 1 Ingin Jaya</span>
+      <span>Belajar hari ini, berdampak esok hari.</span>
+    </footer>
+  </body>
+</html>
